@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.51"
+  version "0.13.52"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.51/candle-0.13.51-darwin-arm64.tar.gz"
-      sha256 "151d742d1f166c6caa4c01ba74ec739c09cf3f71eabffdb372dd717f8ec5dc44"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.52/candle-0.13.52-darwin-arm64.tar.gz"
+      sha256 "3d3b85fb6608ac78ba20775cd890f9b3606285cc866b75382f5f7444ffd30f56"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.51/candle-0.13.51-darwin-x64.tar.gz"
-      sha256 "b760b30513c86138c6c2c813f7afeb17fb69686f58c54b853bb8e8f2266d8abd"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.52/candle-0.13.52-darwin-x64.tar.gz"
+      sha256 "1b0ad24150be21c44d9485de549cd92476571347048bebdba17b8c7fc635e595"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.51/candle-0.13.51-linux-arm64.tar.gz"
-      sha256 "48df2659cc12dc6bf95db8c5f1897718d0d1fa3d6c59c50275f7c5e5de0f25a9"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.52/candle-0.13.52-linux-arm64.tar.gz"
+      sha256 "4cae49f3ac7e31a96ecaf698f919c7df520675c59e98c1e76236c001d2ef89b7"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.51/candle-0.13.51-linux-x64.tar.gz"
-      sha256 "d6498ae36d5575432e10db02041d06defe5ceb15bc518657b8751a57488baab8"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.52/candle-0.13.52-linux-x64.tar.gz"
+      sha256 "1c9bdaa633b6688fa5494919f72f35e6418c85be404f611744748145615b5506"
     end
   end
 
