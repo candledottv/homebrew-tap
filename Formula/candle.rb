@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.52"
+  version "0.13.53"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.52/candle-0.13.52-darwin-arm64.tar.gz"
-      sha256 "3d3b85fb6608ac78ba20775cd890f9b3606285cc866b75382f5f7444ffd30f56"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.53/candle-0.13.53-darwin-arm64.tar.gz"
+      sha256 "ededb6b24f56bca3fd390ad4fce0471b1b6d66c5e528f154d1eb8c5dfd8ce7fc"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.52/candle-0.13.52-darwin-x64.tar.gz"
-      sha256 "1b0ad24150be21c44d9485de549cd92476571347048bebdba17b8c7fc635e595"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.53/candle-0.13.53-darwin-x64.tar.gz"
+      sha256 "24df17d49e8e330698d57cede0feee04ab5e8d5b4677f2a20591a5c0b6ecf9fe"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.52/candle-0.13.52-linux-arm64.tar.gz"
-      sha256 "4cae49f3ac7e31a96ecaf698f919c7df520675c59e98c1e76236c001d2ef89b7"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.53/candle-0.13.53-linux-arm64.tar.gz"
+      sha256 "acc7188ff4e936bad3f2dd33ce69a04d55d192fcd71ab8955685be908c523a3f"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.52/candle-0.13.52-linux-x64.tar.gz"
-      sha256 "1c9bdaa633b6688fa5494919f72f35e6418c85be404f611744748145615b5506"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.53/candle-0.13.53-linux-x64.tar.gz"
+      sha256 "81edada373402402ce5e1753178bb41e039f77a11b69d104c8056d933c3e73f2"
     end
   end
 
