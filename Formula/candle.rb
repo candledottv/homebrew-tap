@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.54"
+  version "0.13.58"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.54/candle-0.13.54-darwin-arm64.tar.gz"
-      sha256 "63bafbec655aa511ab6a443aa99f76a0a66cc53a350c12b2ef912f50d0b1d082"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.58/candle-0.13.58-darwin-arm64.tar.gz"
+      sha256 "528057d248a9667e3fe27af101566b96e3d6779ad591a328d9409f3de47d5974"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.54/candle-0.13.54-darwin-x64.tar.gz"
-      sha256 "e587e658f5ab05524e89e97375051f187c5984e8122286b6c38415ef1a5b4cc0"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.58/candle-0.13.58-darwin-x64.tar.gz"
+      sha256 "8dd40604a707b43299252e3818cc7cd19905706e7856c9c45d9a1872161543b0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.54/candle-0.13.54-linux-arm64.tar.gz"
-      sha256 "6b5af4bfab24430c7cdb9f58f1daf43d6428f172f5d4d7907cffe096ae79d5ba"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.58/candle-0.13.58-linux-arm64.tar.gz"
+      sha256 "dad248083634c86976b187d621f52d0eea4003bb25c0950206d9b36a39c37a16"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.54/candle-0.13.54-linux-x64.tar.gz"
-      sha256 "4ced9d9b1f5a64e68517414afccbf3e0a5e5438bae2ea72b0317ad2a9356f553"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.58/candle-0.13.58-linux-x64.tar.gz"
+      sha256 "3423aa9c9b5cfa1f05f98dac16982364faa102c8e9fef55bfb23784e7e751fd6"
     end
   end
 
