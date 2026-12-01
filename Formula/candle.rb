@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.53"
+  version "0.13.54"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.53/candle-0.13.53-darwin-arm64.tar.gz"
-      sha256 "ededb6b24f56bca3fd390ad4fce0471b1b6d66c5e528f154d1eb8c5dfd8ce7fc"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.54/candle-0.13.54-darwin-arm64.tar.gz"
+      sha256 "63bafbec655aa511ab6a443aa99f76a0a66cc53a350c12b2ef912f50d0b1d082"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.53/candle-0.13.53-darwin-x64.tar.gz"
-      sha256 "24df17d49e8e330698d57cede0feee04ab5e8d5b4677f2a20591a5c0b6ecf9fe"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.54/candle-0.13.54-darwin-x64.tar.gz"
+      sha256 "e587e658f5ab05524e89e97375051f187c5984e8122286b6c38415ef1a5b4cc0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.53/candle-0.13.53-linux-arm64.tar.gz"
-      sha256 "acc7188ff4e936bad3f2dd33ce69a04d55d192fcd71ab8955685be908c523a3f"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.54/candle-0.13.54-linux-arm64.tar.gz"
+      sha256 "6b5af4bfab24430c7cdb9f58f1daf43d6428f172f5d4d7907cffe096ae79d5ba"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.53/candle-0.13.53-linux-x64.tar.gz"
-      sha256 "81edada373402402ce5e1753178bb41e039f77a11b69d104c8056d933c3e73f2"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.54/candle-0.13.54-linux-x64.tar.gz"
+      sha256 "4ced9d9b1f5a64e68517414afccbf3e0a5e5438bae2ea72b0317ad2a9356f553"
     end
   end
 
