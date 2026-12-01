@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.58"
+  version "0.13.59"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.58/candle-0.13.58-darwin-arm64.tar.gz"
-      sha256 "528057d248a9667e3fe27af101566b96e3d6779ad591a328d9409f3de47d5974"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.59/candle-0.13.59-darwin-arm64.tar.gz"
+      sha256 "f8f0a67b2791d39c02b5c029c92e0567b8ee1df9d450c1c16d9eee8f71f42291"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.58/candle-0.13.58-darwin-x64.tar.gz"
-      sha256 "8dd40604a707b43299252e3818cc7cd19905706e7856c9c45d9a1872161543b0"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.59/candle-0.13.59-darwin-x64.tar.gz"
+      sha256 "8d3edf2a427c9c112524b7f19fff4dd37e39a5a9da44e6171717a1549d910262"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.58/candle-0.13.58-linux-arm64.tar.gz"
-      sha256 "dad248083634c86976b187d621f52d0eea4003bb25c0950206d9b36a39c37a16"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.59/candle-0.13.59-linux-arm64.tar.gz"
+      sha256 "8952e1cecf49a4d715d3f60be596b133e9389cca4849c105d411f01cdf9cd528"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.58/candle-0.13.58-linux-x64.tar.gz"
-      sha256 "3423aa9c9b5cfa1f05f98dac16982364faa102c8e9fef55bfb23784e7e751fd6"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.59/candle-0.13.59-linux-x64.tar.gz"
+      sha256 "fad4136873be18ac17fada24967f64875d4a8681133000beccc9935917fe166a"
     end
   end
 
