@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.59"
+  version "0.13.60"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.59/candle-0.13.59-darwin-arm64.tar.gz"
-      sha256 "f8f0a67b2791d39c02b5c029c92e0567b8ee1df9d450c1c16d9eee8f71f42291"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.60/candle-0.13.60-darwin-arm64.tar.gz"
+      sha256 "7a0ceb300936092b2c0f720ac387073790f65c56e70858fb1935ccc9e59e5327"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.59/candle-0.13.59-darwin-x64.tar.gz"
-      sha256 "8d3edf2a427c9c112524b7f19fff4dd37e39a5a9da44e6171717a1549d910262"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.60/candle-0.13.60-darwin-x64.tar.gz"
+      sha256 "bede505103c17e011f57728efde388ea326a392ef7403ab65028ae60a34ed931"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.59/candle-0.13.59-linux-arm64.tar.gz"
-      sha256 "8952e1cecf49a4d715d3f60be596b133e9389cca4849c105d411f01cdf9cd528"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.60/candle-0.13.60-linux-arm64.tar.gz"
+      sha256 "72115f2f313958c0139b1fdff90c8c42200d556d1ccf2427d1848353f554fb94"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.59/candle-0.13.59-linux-x64.tar.gz"
-      sha256 "fad4136873be18ac17fada24967f64875d4a8681133000beccc9935917fe166a"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.60/candle-0.13.60-linux-x64.tar.gz"
+      sha256 "9bf12e1506cfe6184c46e6bf48be5c0aeb350c01cbf129f3ba292d1eaebe1ee6"
     end
   end
 
