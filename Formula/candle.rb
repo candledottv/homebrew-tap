@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.60"
+  version "0.13.61"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.60/candle-0.13.60-darwin-arm64.tar.gz"
-      sha256 "7a0ceb300936092b2c0f720ac387073790f65c56e70858fb1935ccc9e59e5327"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.61/candle-0.13.61-darwin-arm64.tar.gz"
+      sha256 "a52db50c069e49778579a78dfa750855d46863b461442a5a10d0efc13236b478"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.60/candle-0.13.60-darwin-x64.tar.gz"
-      sha256 "bede505103c17e011f57728efde388ea326a392ef7403ab65028ae60a34ed931"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.61/candle-0.13.61-darwin-x64.tar.gz"
+      sha256 "57fccd908da9041da984832a8ca862d288659a156546e60e53fb793ed7215d6f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.60/candle-0.13.60-linux-arm64.tar.gz"
-      sha256 "72115f2f313958c0139b1fdff90c8c42200d556d1ccf2427d1848353f554fb94"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.61/candle-0.13.61-linux-arm64.tar.gz"
+      sha256 "ff0513e2eed70f585e730f70c1c18cc8e58f034f5e2d45c7d1cb57dbc4d8bc32"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.60/candle-0.13.60-linux-x64.tar.gz"
-      sha256 "9bf12e1506cfe6184c46e6bf48be5c0aeb350c01cbf129f3ba292d1eaebe1ee6"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.61/candle-0.13.61-linux-x64.tar.gz"
+      sha256 "6b2d07c9e475ecd2f61776fc0cc841df0139cd298c103c485b8de980709bce8d"
     end
   end
 
