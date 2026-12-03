@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.64"
+  version "0.13.65"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.64/candle-0.13.64-darwin-arm64.tar.gz"
-      sha256 "90a221d69c1ecd89133540ad6a6fa807141be794c2a3ec6412c48a96eb95f1aa"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.65/candle-0.13.65-darwin-arm64.tar.gz"
+      sha256 "c651e6a1442df4efb60ed561d95819532bc16df39451f94c0372060f12152192"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.64/candle-0.13.64-darwin-x64.tar.gz"
-      sha256 "db727632365c7ccf84e9878cb196f28f6284a8b558d01e87fe3418c8ca38c769"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.65/candle-0.13.65-darwin-x64.tar.gz"
+      sha256 "6f3c06169c55801cbaea2284f3d17b9a33013882cad487c613ba562cbb18e52f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.64/candle-0.13.64-linux-arm64.tar.gz"
-      sha256 "7ed4ea5b47d5c30181f8bae54f5b700c7e796283b5b570e9882ca3afb4e7bfcf"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.65/candle-0.13.65-linux-arm64.tar.gz"
+      sha256 "fca08af80ceb9d14e162fbe8708f7cc82a2f0b4257b4377d8da32b305ca3a197"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.64/candle-0.13.64-linux-x64.tar.gz"
-      sha256 "f8ca6efed69702c28ff976ac802cebc4a6ca7862a1a64a23a50b0b171de1b197"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.65/candle-0.13.65-linux-x64.tar.gz"
+      sha256 "cca75bfc8f046c0944b256b81ba8844b54c34d944566bee5db86a8965120e23a"
     end
   end
 
