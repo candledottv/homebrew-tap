@@ -1,7 +1,7 @@
 class CandleHarness < Formula
   desc "Trading terminal for Candle with your coding agent built in"
   homepage "https://candle.tv"
-  version "0.7.3"
+  version "0.7.4"
   license "MIT"
 
   on_macos do
@@ -10,23 +10,23 @@ class CandleHarness < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/harness/releases/download/v0.7.3/candle-harness-0.7.3-darwin-arm64.tar.gz"
-      sha256 "a002e52713c15e8a5231a87a48874a7cd818009e77f7221970a0aa4798c74521"
+      url "https://github.com/candledottv/harness/releases/download/v0.7.4/candle-harness-0.7.4-darwin-arm64.tar.gz"
+      sha256 "44a55a3a0b3c561f6b5254e927d63df175d94ba253f21a3a5e2b63c1fda80ef0"
     end
     on_intel do
-      url "https://github.com/candledottv/harness/releases/download/v0.7.3/candle-harness-0.7.3-darwin-x64.tar.gz"
-      sha256 "a2e07da1f6719d826427a2e5717eaf6fab0fd0b02f24419ea67b495fa4e6f420"
+      url "https://github.com/candledottv/harness/releases/download/v0.7.4/candle-harness-0.7.4-darwin-x64.tar.gz"
+      sha256 "2ae47b546bf1bea5fd9c3e9c1aea8611c92c42790423430bbcb0614e12306d2b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/harness/releases/download/v0.7.3/candle-harness-0.7.3-linux-arm64.tar.gz"
-      sha256 "afa331abb0ba94a3cdd6ea234f04dbcde3542b3470935ce94c171a808e1faec2"
+      url "https://github.com/candledottv/harness/releases/download/v0.7.4/candle-harness-0.7.4-linux-arm64.tar.gz"
+      sha256 "52b4b298b7d907ddf27275cfaee5de8b8f8eb3ccd772938d927e7656aecbe8f6"
     end
     on_intel do
-      url "https://github.com/candledottv/harness/releases/download/v0.7.3/candle-harness-0.7.3-linux-x64.tar.gz"
-      sha256 "94b2f067132a5c6317221a44541c5a7ce1b0c02122ad2ab34eb9bc406f471c25"
+      url "https://github.com/candledottv/harness/releases/download/v0.7.4/candle-harness-0.7.4-linux-x64.tar.gz"
+      sha256 "b5f88ddd5dee371b166c9ab1c449a46b29d57c2c386d910ec53cc304342a40bc"
     end
   end
 
