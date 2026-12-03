@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.66"
+  version "0.13.68"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.66/candle-0.13.66-darwin-arm64.tar.gz"
-      sha256 "04f7648ad39bb5fbc9c90fe74cda7388d32d9f0a732aa8f908d833155d0da6e4"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.68/candle-0.13.68-darwin-arm64.tar.gz"
+      sha256 "1f224f87b1a54826b9be2bb00a5f824117c7cd99e585b6b5f51979dd1029ffe9"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.66/candle-0.13.66-darwin-x64.tar.gz"
-      sha256 "0857bf53f3fb356b8713a2edac5d8ea2c9a066b7d1677a1da2011ccebf8c0d5f"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.68/candle-0.13.68-darwin-x64.tar.gz"
+      sha256 "f93095c463bcecdfc4a53e85307ddd4a662b768cb56205af33e8e0af551c70d6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.66/candle-0.13.66-linux-arm64.tar.gz"
-      sha256 "bd5c96dd0d6f06115f8662f41a4712149f7c10c6f56a8fffe034097523781fa9"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.68/candle-0.13.68-linux-arm64.tar.gz"
+      sha256 "3e2072310097552c3d577d8c7601c0d2853de5182feb420f693d454d800d140c"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.66/candle-0.13.66-linux-x64.tar.gz"
-      sha256 "35a41e1eddb697b6c00c9f966d879153a747d558c57b3ad54203c859c6f08328"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.68/candle-0.13.68-linux-x64.tar.gz"
+      sha256 "26c42166c931ca996e9126f409cd66723ba476ad873c7d235278701ed80457d0"
     end
   end
 
