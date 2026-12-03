@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.63"
+  version "0.13.62"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.63/candle-0.13.63-darwin-arm64.tar.gz"
-      sha256 "ddf67614e7a613593245fc89942b0dedde066c770708bbd2f4dfcba076689997"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.62/candle-0.13.62-darwin-arm64.tar.gz"
+      sha256 "8ee4b4dfb093280ea88075fccd063c54957147ec44d0db5b03d2673ba64ab405"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.63/candle-0.13.63-darwin-x64.tar.gz"
-      sha256 "dc38f4603fc17b0443ce3b4076a78d9583cbc44bc18d6a53db09a9b1d2c25b48"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.62/candle-0.13.62-darwin-x64.tar.gz"
+      sha256 "6323a8aaf780cb14c2ee61ba04a47543010251400b0972b69883ff0b1418c2d6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.63/candle-0.13.63-linux-arm64.tar.gz"
-      sha256 "c1d22f0f13fb8742d5c8a070f3e2c47fd1f2edc61ecd381fa167feff545e2d12"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.62/candle-0.13.62-linux-arm64.tar.gz"
+      sha256 "b14784d9eae24973f4b4bfc50e08a99b3ce4c85bbd6c03b33183c35813f00437"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.63/candle-0.13.63-linux-x64.tar.gz"
-      sha256 "4a871095d84d9fc3037125329af517dee4ff3684acb65476793655225cc38832"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.62/candle-0.13.62-linux-x64.tar.gz"
+      sha256 "d918b74f8527025caea4f906c4fc39d9f30f367203d437cee162ab321165afe1"
     end
   end
 
