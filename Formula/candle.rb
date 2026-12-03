@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.68"
+  version "0.13.69"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.68/candle-0.13.68-darwin-arm64.tar.gz"
-      sha256 "1f224f87b1a54826b9be2bb00a5f824117c7cd99e585b6b5f51979dd1029ffe9"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.69/candle-0.13.69-darwin-arm64.tar.gz"
+      sha256 "38ef1b1f8cc7a32ce2be697aa6993663cd8fca844842c5885af11eab8785d13e"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.68/candle-0.13.68-darwin-x64.tar.gz"
-      sha256 "f93095c463bcecdfc4a53e85307ddd4a662b768cb56205af33e8e0af551c70d6"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.69/candle-0.13.69-darwin-x64.tar.gz"
+      sha256 "68e2a50e88944dd0ffcf9f86e1f5241eba76c3ea771650825e839c4a6b8e9c55"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.68/candle-0.13.68-linux-arm64.tar.gz"
-      sha256 "3e2072310097552c3d577d8c7601c0d2853de5182feb420f693d454d800d140c"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.69/candle-0.13.69-linux-arm64.tar.gz"
+      sha256 "2539bdfd24577f780f45c2287298ad910f093d079555f776276b1fc798635e84"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.68/candle-0.13.68-linux-x64.tar.gz"
-      sha256 "26c42166c931ca996e9126f409cd66723ba476ad873c7d235278701ed80457d0"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.69/candle-0.13.69-linux-x64.tar.gz"
+      sha256 "081c6bd94c6adf678fae835e73b828229fd19e1adebea53f69326ef9bd648a5b"
     end
   end
 
