@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.65"
+  version "0.13.66"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.65/candle-0.13.65-darwin-arm64.tar.gz"
-      sha256 "c651e6a1442df4efb60ed561d95819532bc16df39451f94c0372060f12152192"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.66/candle-0.13.66-darwin-arm64.tar.gz"
+      sha256 "04f7648ad39bb5fbc9c90fe74cda7388d32d9f0a732aa8f908d833155d0da6e4"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.65/candle-0.13.65-darwin-x64.tar.gz"
-      sha256 "6f3c06169c55801cbaea2284f3d17b9a33013882cad487c613ba562cbb18e52f"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.66/candle-0.13.66-darwin-x64.tar.gz"
+      sha256 "0857bf53f3fb356b8713a2edac5d8ea2c9a066b7d1677a1da2011ccebf8c0d5f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.65/candle-0.13.65-linux-arm64.tar.gz"
-      sha256 "fca08af80ceb9d14e162fbe8708f7cc82a2f0b4257b4377d8da32b305ca3a197"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.66/candle-0.13.66-linux-arm64.tar.gz"
+      sha256 "bd5c96dd0d6f06115f8662f41a4712149f7c10c6f56a8fffe034097523781fa9"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.65/candle-0.13.65-linux-x64.tar.gz"
-      sha256 "cca75bfc8f046c0944b256b81ba8844b54c34d944566bee5db86a8965120e23a"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.66/candle-0.13.66-linux-x64.tar.gz"
+      sha256 "35a41e1eddb697b6c00c9f966d879153a747d558c57b3ad54203c859c6f08328"
     end
   end
 
