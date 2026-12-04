@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.69"
+  version "0.13.70"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.69/candle-0.13.69-darwin-arm64.tar.gz"
-      sha256 "38ef1b1f8cc7a32ce2be697aa6993663cd8fca844842c5885af11eab8785d13e"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.70/candle-0.13.70-darwin-arm64.tar.gz"
+      sha256 "19386f939e68a15d7515a2d250de1c91f9f090fb5969805c60f4539667e9a35e"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.69/candle-0.13.69-darwin-x64.tar.gz"
-      sha256 "68e2a50e88944dd0ffcf9f86e1f5241eba76c3ea771650825e839c4a6b8e9c55"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.70/candle-0.13.70-darwin-x64.tar.gz"
+      sha256 "26bb05659eb692c55916a3bb16aa85f3aa15c5da6d0496664d15b3980400e366"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.69/candle-0.13.69-linux-arm64.tar.gz"
-      sha256 "2539bdfd24577f780f45c2287298ad910f093d079555f776276b1fc798635e84"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.70/candle-0.13.70-linux-arm64.tar.gz"
+      sha256 "34bab0980014b8270e4249b4fca755e0514bf031e0e0760fdba7c7044ae34584"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.69/candle-0.13.69-linux-x64.tar.gz"
-      sha256 "081c6bd94c6adf678fae835e73b828229fd19e1adebea53f69326ef9bd648a5b"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.70/candle-0.13.70-linux-x64.tar.gz"
+      sha256 "fc0275cb66361df7396ff6ea43636a0cceaf9d5433bb9de7a52a9410ba3b6699"
     end
   end
 
