@@ -1,19 +1,21 @@
 cask "candle-desktop" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.8"
-  sha256 arm:   "7d08c761c95bea449f7d65b1e58b6d113ae069c73090fdfb942359ba09d75349",
-         intel: "b7aa3778a783be44060344be11f523675aaaf0b870c96f255c6031d7ef4113c2"
+  version "0.1.10"
+  sha256 arm:   "945eb1384321ef59d9fee08f1bb00c6d94e27f4d4361d0256e1fecaaca5c71f8",
+         intel: "e766922fc4ede570509acc7631d2556b3f2d62bff841c192e3d7a501877a650c"
 
-  url "https://github.com/candledottv/candle-desktop/releases/download/v#{version}/candle_#{version}_#{arch}.dmg",
-      verified: "github.com/candledottv/candle-desktop/"
+  url "https://pkg.candle.tv/desktop/v#{version}/candle_#{version}_#{arch}.dmg",
+      verified: "pkg.candle.tv/desktop/"
   name "Candle"
   desc "Minimal dark glass desktop workspace for Candle Harness"
   homepage "https://candle.tv"
 
   livecheck do
-    url :url
-    strategy :github_latest
+    url "https://pkg.candle.tv/desktop/latest.json"
+    strategy :json do |json|
+      json["version"]
+    end
   end
 
   auto_updates true
