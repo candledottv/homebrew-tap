@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.75"
+  version "0.13.76"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.75/candle-0.13.75-darwin-arm64.tar.gz"
-      sha256 "9d7cbfc46291915460ad9b48875fbac703aaa492045efa7e1174dc9ae8bd7178"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.76/candle-0.13.76-darwin-arm64.tar.gz"
+      sha256 "1c0701bd80bb077fd14f497d22be96c8bf07af9234937f238995f7999f498904"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.75/candle-0.13.75-darwin-x64.tar.gz"
-      sha256 "cd625dfecfe365a901ee3796621abb6aef6151d53e3141ad901e979333252d58"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.76/candle-0.13.76-darwin-x64.tar.gz"
+      sha256 "1c76d5d374da3842066389e594c6ae53daaf96373a2984bc7639c4a637ba5c52"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.75/candle-0.13.75-linux-arm64.tar.gz"
-      sha256 "a99b722f4182014a57ef970f02b89d33e2c53f4a1c9eb2e6644cdda8bd9318a7"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.76/candle-0.13.76-linux-arm64.tar.gz"
+      sha256 "faeb2c8f5548c3794f68ad97164d67f18ea829692884af0a09a316d02e4eb5fe"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.75/candle-0.13.75-linux-x64.tar.gz"
-      sha256 "b273eb12222fa8b6b8a4b4bdf010a32ed4ede7ad2b6f7b7907fbb8f711eb25b4"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.76/candle-0.13.76-linux-x64.tar.gz"
+      sha256 "3e481003a81fba29391e26f9adf665854f0df7abacf45ee17ca5ecf086c4d58e"
     end
   end
 
