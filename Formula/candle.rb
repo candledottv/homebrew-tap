@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.77"
+  version "0.13.78"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.77/candle-0.13.77-darwin-arm64.tar.gz"
-      sha256 "2eb049cbcf3b9170577926a07c98e9a6364cf0779b2126d3a416204c1d259583"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.78/candle-0.13.78-darwin-arm64.tar.gz"
+      sha256 "abb76a47165a6cd5cdf4669c83611ee02280fca838b2a4c22d45162f06ee62b2"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.77/candle-0.13.77-darwin-x64.tar.gz"
-      sha256 "8ba9e241661c5387449d35a6ea217d3b48cc715d9f21898567aae158ce6b0f5d"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.78/candle-0.13.78-darwin-x64.tar.gz"
+      sha256 "92d6ff452e84dcecf586763064d4b0ac578b1312d8b6120237ebea44402495f4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.77/candle-0.13.77-linux-arm64.tar.gz"
-      sha256 "7c89ec8bbc63ba78cd9c8ac0b4fd386534206f10c5ed543db11c472f054787dd"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.78/candle-0.13.78-linux-arm64.tar.gz"
+      sha256 "5df433347070cacb2c2dbfcbefc36d0f2b844839e2d7ed89973260feb3882882"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.77/candle-0.13.77-linux-x64.tar.gz"
-      sha256 "e6a67704304bc4db58ddab50febb247fe7504343d57d1c30675044fbaa165ce6"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.78/candle-0.13.78-linux-x64.tar.gz"
+      sha256 "fcaf9c3bb847e165333e75d33d24b6f5bdb7ba998c546e9624cbd70055952c83"
     end
   end
 
