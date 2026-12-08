@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.76"
+  version "0.13.77"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.76/candle-0.13.76-darwin-arm64.tar.gz"
-      sha256 "1c0701bd80bb077fd14f497d22be96c8bf07af9234937f238995f7999f498904"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.77/candle-0.13.77-darwin-arm64.tar.gz"
+      sha256 "2eb049cbcf3b9170577926a07c98e9a6364cf0779b2126d3a416204c1d259583"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.76/candle-0.13.76-darwin-x64.tar.gz"
-      sha256 "1c76d5d374da3842066389e594c6ae53daaf96373a2984bc7639c4a637ba5c52"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.77/candle-0.13.77-darwin-x64.tar.gz"
+      sha256 "8ba9e241661c5387449d35a6ea217d3b48cc715d9f21898567aae158ce6b0f5d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.76/candle-0.13.76-linux-arm64.tar.gz"
-      sha256 "faeb2c8f5548c3794f68ad97164d67f18ea829692884af0a09a316d02e4eb5fe"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.77/candle-0.13.77-linux-arm64.tar.gz"
+      sha256 "7c89ec8bbc63ba78cd9c8ac0b4fd386534206f10c5ed543db11c472f054787dd"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.76/candle-0.13.76-linux-x64.tar.gz"
-      sha256 "3e481003a81fba29391e26f9adf665854f0df7abacf45ee17ca5ecf086c4d58e"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.77/candle-0.13.77-linux-x64.tar.gz"
+      sha256 "e6a67704304bc4db58ddab50febb247fe7504343d57d1c30675044fbaa165ce6"
     end
   end
 
