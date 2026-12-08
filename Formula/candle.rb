@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.73"
+  version "0.13.75"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.73/candle-0.13.73-darwin-arm64.tar.gz"
-      sha256 "7e20b3906db24b8bff0651d67357cd800da162686774b6e3a7bbe7a78d472dc8"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.75/candle-0.13.75-darwin-arm64.tar.gz"
+      sha256 "9d7cbfc46291915460ad9b48875fbac703aaa492045efa7e1174dc9ae8bd7178"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.73/candle-0.13.73-darwin-x64.tar.gz"
-      sha256 "9c2e217a959c635b2f12a72d740a221c62d609fb49708fb35c2bf5d170f73649"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.75/candle-0.13.75-darwin-x64.tar.gz"
+      sha256 "cd625dfecfe365a901ee3796621abb6aef6151d53e3141ad901e979333252d58"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.73/candle-0.13.73-linux-arm64.tar.gz"
-      sha256 "3a2c5f140820d0b5790920e7aa4ad0ed274351d241dfb2b845e6216783a10db9"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.75/candle-0.13.75-linux-arm64.tar.gz"
+      sha256 "a99b722f4182014a57ef970f02b89d33e2c53f4a1c9eb2e6644cdda8bd9318a7"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.73/candle-0.13.73-linux-x64.tar.gz"
-      sha256 "6b03eefe8a8571c4ee21419944bc06da0a03c4cfa4a5625ed35a624c6b4f65a8"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.75/candle-0.13.75-linux-x64.tar.gz"
+      sha256 "b273eb12222fa8b6b8a4b4bdf010a32ed4ede7ad2b6f7b7907fbb8f711eb25b4"
     end
   end
 
