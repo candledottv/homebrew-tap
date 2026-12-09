@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.79"
+  version "0.13.80"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.79/candle-0.13.79-darwin-arm64.tar.gz"
-      sha256 "80f8d4a8b2a834297193c6fa8e7692b0942f4665a96c975c7b909c84f33f163a"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.80/candle-0.13.80-darwin-arm64.tar.gz"
+      sha256 "abed53a9af1ca55e3816ac67bcb2b7ba099fc8dd8e460cd68701f0e538d093a7"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.79/candle-0.13.79-darwin-x64.tar.gz"
-      sha256 "a1401c7bf64323e6f2ebfeabce69204905766b1675316f9217b2e679d5753eb9"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.80/candle-0.13.80-darwin-x64.tar.gz"
+      sha256 "7c63a5aa33b26ff91c722b5dc1aadaeb13f9dc600078f02f024fd9886a2a89e0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.79/candle-0.13.79-linux-arm64.tar.gz"
-      sha256 "cfa342fdde3b09afc2f5699d5defb0a886094ffa1f5e89a46e82c8678870e22c"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.80/candle-0.13.80-linux-arm64.tar.gz"
+      sha256 "ea08b29a972590326c5a30c9b5677731ca3a1e10a91e7ef3a83d6b76935f8f27"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.79/candle-0.13.79-linux-x64.tar.gz"
-      sha256 "9c7c3022928f5fa35912613df9645304314a0ad3cb93a8eb45c6bc96e6c02d3c"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.80/candle-0.13.80-linux-x64.tar.gz"
+      sha256 "083c3ca298305623a081b73e23ef4b4931c054dc3958c34d5534d932208d09a9"
     end
   end
 
