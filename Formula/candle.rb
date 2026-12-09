@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.78"
+  version "0.13.79"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.78/candle-0.13.78-darwin-arm64.tar.gz"
-      sha256 "abb76a47165a6cd5cdf4669c83611ee02280fca838b2a4c22d45162f06ee62b2"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.79/candle-0.13.79-darwin-arm64.tar.gz"
+      sha256 "80f8d4a8b2a834297193c6fa8e7692b0942f4665a96c975c7b909c84f33f163a"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.78/candle-0.13.78-darwin-x64.tar.gz"
-      sha256 "92d6ff452e84dcecf586763064d4b0ac578b1312d8b6120237ebea44402495f4"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.79/candle-0.13.79-darwin-x64.tar.gz"
+      sha256 "a1401c7bf64323e6f2ebfeabce69204905766b1675316f9217b2e679d5753eb9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.78/candle-0.13.78-linux-arm64.tar.gz"
-      sha256 "5df433347070cacb2c2dbfcbefc36d0f2b844839e2d7ed89973260feb3882882"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.79/candle-0.13.79-linux-arm64.tar.gz"
+      sha256 "cfa342fdde3b09afc2f5699d5defb0a886094ffa1f5e89a46e82c8678870e22c"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.78/candle-0.13.78-linux-x64.tar.gz"
-      sha256 "fcaf9c3bb847e165333e75d33d24b6f5bdb7ba998c546e9624cbd70055952c83"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.79/candle-0.13.79-linux-x64.tar.gz"
+      sha256 "9c7c3022928f5fa35912613df9645304314a0ad3cb93a8eb45c6bc96e6c02d3c"
     end
   end
 
