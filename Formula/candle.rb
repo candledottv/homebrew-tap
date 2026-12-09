@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.80"
+  version "0.13.81"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.80/candle-0.13.80-darwin-arm64.tar.gz"
-      sha256 "abed53a9af1ca55e3816ac67bcb2b7ba099fc8dd8e460cd68701f0e538d093a7"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.81/candle-0.13.81-darwin-arm64.tar.gz"
+      sha256 "991b519b75bc35113925c4f9c046b3344dbe4802d292cb82852c38cb52d82498"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.80/candle-0.13.80-darwin-x64.tar.gz"
-      sha256 "7c63a5aa33b26ff91c722b5dc1aadaeb13f9dc600078f02f024fd9886a2a89e0"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.81/candle-0.13.81-darwin-x64.tar.gz"
+      sha256 "46d942448ee98dcb51dcbd7b04b8599c83e53bfb040ed1b77f87be6f24e951fb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.80/candle-0.13.80-linux-arm64.tar.gz"
-      sha256 "ea08b29a972590326c5a30c9b5677731ca3a1e10a91e7ef3a83d6b76935f8f27"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.81/candle-0.13.81-linux-arm64.tar.gz"
+      sha256 "5966d6f2fba00e4f7e5c43ceb1c51a014dc2f150b7e3b21e3de5b4995fc288d8"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.80/candle-0.13.80-linux-x64.tar.gz"
-      sha256 "083c3ca298305623a081b73e23ef4b4931c054dc3958c34d5534d932208d09a9"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.81/candle-0.13.81-linux-x64.tar.gz"
+      sha256 "f9d5a6dbd46dc981439d73518bce3ef0b20d63aeb0189a377443c75265d0abda"
     end
   end
 
