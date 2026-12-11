@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.81"
+  version "0.13.82"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.81/candle-0.13.81-darwin-arm64.tar.gz"
-      sha256 "991b519b75bc35113925c4f9c046b3344dbe4802d292cb82852c38cb52d82498"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.82/candle-0.13.82-darwin-arm64.tar.gz"
+      sha256 "36a16f0367a559228c3be61c81580eed0215497cc344e9bc8ff0630c4636b371"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.81/candle-0.13.81-darwin-x64.tar.gz"
-      sha256 "46d942448ee98dcb51dcbd7b04b8599c83e53bfb040ed1b77f87be6f24e951fb"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.82/candle-0.13.82-darwin-x64.tar.gz"
+      sha256 "668745beea800acc65215d3fa6ed9124fb10978d9ac64b3bdb6a35c0c0c589ab"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.81/candle-0.13.81-linux-arm64.tar.gz"
-      sha256 "5966d6f2fba00e4f7e5c43ceb1c51a014dc2f150b7e3b21e3de5b4995fc288d8"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.82/candle-0.13.82-linux-arm64.tar.gz"
+      sha256 "d7639332d4b961233b71e1c8afff6f494c3e4dbc365e7626a6053088572672a1"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.81/candle-0.13.81-linux-x64.tar.gz"
-      sha256 "f9d5a6dbd46dc981439d73518bce3ef0b20d63aeb0189a377443c75265d0abda"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.82/candle-0.13.82-linux-x64.tar.gz"
+      sha256 "608ef3d470f2a54be1a1051fe94f8ae6c7b412df5dd9614cc7250fac19da16ac"
     end
   end
 
