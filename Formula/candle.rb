@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.85"
+  version "0.13.86"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.85/candle-0.13.85-darwin-arm64.tar.gz"
-      sha256 "616577b07b843f3cd4977624359415b89100ca77ce11d6edbec89b682003931e"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.86/candle-0.13.86-darwin-arm64.tar.gz"
+      sha256 "c4ac249292790b86babaebeef470db1af4146c133819a3a2f2c53a97b834b1da"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.85/candle-0.13.85-darwin-x64.tar.gz"
-      sha256 "eebec0e142cc89d0507e6322997b4d07d6e94b1397621ced95847572e46ae7ca"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.86/candle-0.13.86-darwin-x64.tar.gz"
+      sha256 "dae149068b10e010fa419a0ceca2c2cf579cc0e38d12ffdca7337d0d38378501"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.85/candle-0.13.85-linux-arm64.tar.gz"
-      sha256 "bff25016a3db7656230a297654eda151976a20dccd24f01a0538cd29a5aa02e1"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.86/candle-0.13.86-linux-arm64.tar.gz"
+      sha256 "f1204d74049aa5de9888c60f9aad045e47eec9029fa98ee5ecce49bcbbd0726b"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.85/candle-0.13.85-linux-x64.tar.gz"
-      sha256 "31442808ad80e0c43f7915010615b7680886048937f2860a38de1aa71fbe490e"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.86/candle-0.13.86-linux-x64.tar.gz"
+      sha256 "62075940c8f0bf9febff53cb3d39a88db72a16ac999426f20c86c5409eff45a2"
     end
   end
 
