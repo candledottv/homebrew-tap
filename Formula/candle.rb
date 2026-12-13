@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.87"
+  version "0.13.88"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.87/candle-0.13.87-darwin-arm64.tar.gz"
-      sha256 "23e76e04b078fde6572cfbd770c3439b91ae0dc43a80905607f2354dfb77a9f5"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.88/candle-0.13.88-darwin-arm64.tar.gz"
+      sha256 "8316cd66878bd5d42e0e6dee8c33773f96f8bcab43ab798fc7ea9c49fb4fd14e"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.87/candle-0.13.87-darwin-x64.tar.gz"
-      sha256 "60684e86bc8da59504bf777b7b4e3b917c1d14d5118f7e02ed8d426f5593428b"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.88/candle-0.13.88-darwin-x64.tar.gz"
+      sha256 "0c9c8f42c84070f19c80b200dbd44d06798365cd0f1449dcf8fc3b28475ba84e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.87/candle-0.13.87-linux-arm64.tar.gz"
-      sha256 "64543398fe907ebcacb75f6490cc2b3f4cb8827929bddda64ebeaa94e6bfd03e"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.88/candle-0.13.88-linux-arm64.tar.gz"
+      sha256 "576cf6fc6c99a41913ab61d7098907a613fbe2f0744f8f20eae4a583643bf5fb"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.87/candle-0.13.87-linux-x64.tar.gz"
-      sha256 "eb15142757e18385bfeca65f8032a09dba5157975645897f23bf99b5b5b9aa23"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.88/candle-0.13.88-linux-x64.tar.gz"
+      sha256 "e47bfaa45390b5a7673914a6067105d1b00e3eb8580ede7b01ee67f59f3a12a5"
     end
   end
 
