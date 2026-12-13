@@ -1,9 +1,9 @@
 cask "candle-desktop" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.13"
-  sha256 arm:   "008106f5a3b5269abe07dcd17b1cbbb46b274bb551175c71a521e55f6efaa6db",
-         intel: "d41b20c6470f2af9cd2231b8ea2c9f8d66cc3a0520be81268015ce7ccebf3408"
+  version "0.1.14"
+  sha256 arm:   "4ee634f1c9ce08a22175c36a1474134cc735f6bd4a4f7dbee6c7c7f23dc4f118",
+         intel: "898c57108b20ea4a309e7ece4164350e559abe561a4bbab998355276fcf29b28"
 
   url "https://pkg.candle.tv/desktop/v#{version}/candle_#{version}_#{arch}.dmg",
       verified: "pkg.candle.tv/desktop/"
