@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.86"
+  version "0.13.87"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.86/candle-0.13.86-darwin-arm64.tar.gz"
-      sha256 "c4ac249292790b86babaebeef470db1af4146c133819a3a2f2c53a97b834b1da"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.87/candle-0.13.87-darwin-arm64.tar.gz"
+      sha256 "23e76e04b078fde6572cfbd770c3439b91ae0dc43a80905607f2354dfb77a9f5"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.86/candle-0.13.86-darwin-x64.tar.gz"
-      sha256 "dae149068b10e010fa419a0ceca2c2cf579cc0e38d12ffdca7337d0d38378501"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.87/candle-0.13.87-darwin-x64.tar.gz"
+      sha256 "60684e86bc8da59504bf777b7b4e3b917c1d14d5118f7e02ed8d426f5593428b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.86/candle-0.13.86-linux-arm64.tar.gz"
-      sha256 "f1204d74049aa5de9888c60f9aad045e47eec9029fa98ee5ecce49bcbbd0726b"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.87/candle-0.13.87-linux-arm64.tar.gz"
+      sha256 "64543398fe907ebcacb75f6490cc2b3f4cb8827929bddda64ebeaa94e6bfd03e"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.86/candle-0.13.86-linux-x64.tar.gz"
-      sha256 "62075940c8f0bf9febff53cb3d39a88db72a16ac999426f20c86c5409eff45a2"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.87/candle-0.13.87-linux-x64.tar.gz"
+      sha256 "eb15142757e18385bfeca65f8032a09dba5157975645897f23bf99b5b5b9aa23"
     end
   end
 
