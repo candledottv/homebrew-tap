@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.88"
+  version "0.13.89"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.88/candle-0.13.88-darwin-arm64.tar.gz"
-      sha256 "8316cd66878bd5d42e0e6dee8c33773f96f8bcab43ab798fc7ea9c49fb4fd14e"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.89/candle-0.13.89-darwin-arm64.tar.gz"
+      sha256 "8d90efa2e2e317b748e1e3e198f358db7e67e0664587713e74e2e17e1152aec7"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.88/candle-0.13.88-darwin-x64.tar.gz"
-      sha256 "0c9c8f42c84070f19c80b200dbd44d06798365cd0f1449dcf8fc3b28475ba84e"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.89/candle-0.13.89-darwin-x64.tar.gz"
+      sha256 "486dd7077b16fc588217faec12eb80bba584e6a57e602385223c90c8f83c5dcf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.88/candle-0.13.88-linux-arm64.tar.gz"
-      sha256 "576cf6fc6c99a41913ab61d7098907a613fbe2f0744f8f20eae4a583643bf5fb"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.89/candle-0.13.89-linux-arm64.tar.gz"
+      sha256 "21d60a21f67e0065bd399b45bf87570e2a26c19ae8d8ed4643901d2c94f6172a"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.88/candle-0.13.88-linux-x64.tar.gz"
-      sha256 "e47bfaa45390b5a7673914a6067105d1b00e3eb8580ede7b01ee67f59f3a12a5"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.89/candle-0.13.89-linux-x64.tar.gz"
+      sha256 "dbe4f2db34e4d033b73ccd2fa3f92ea786857c060e5c50d130f50b3a98019fb9"
     end
   end
 
