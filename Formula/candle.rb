@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.89"
+  version "0.13.90"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.89/candle-0.13.89-darwin-arm64.tar.gz"
-      sha256 "8d90efa2e2e317b748e1e3e198f358db7e67e0664587713e74e2e17e1152aec7"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.90/candle-0.13.90-darwin-arm64.tar.gz"
+      sha256 "fc50bf8185ba4c59884315cbfa37d8c416a5251c43e275230e45ee8df4523793"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.89/candle-0.13.89-darwin-x64.tar.gz"
-      sha256 "486dd7077b16fc588217faec12eb80bba584e6a57e602385223c90c8f83c5dcf"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.90/candle-0.13.90-darwin-x64.tar.gz"
+      sha256 "864a12737ea2b0f07545742b3949dd2c2698bce58900b096abb6c49c8e93b03f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.89/candle-0.13.89-linux-arm64.tar.gz"
-      sha256 "21d60a21f67e0065bd399b45bf87570e2a26c19ae8d8ed4643901d2c94f6172a"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.90/candle-0.13.90-linux-arm64.tar.gz"
+      sha256 "642c425e876ce658947c0626a6a700e91da32be99816141ff97484a28cac6834"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.89/candle-0.13.89-linux-x64.tar.gz"
-      sha256 "dbe4f2db34e4d033b73ccd2fa3f92ea786857c060e5c50d130f50b3a98019fb9"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.90/candle-0.13.90-linux-x64.tar.gz"
+      sha256 "0aa4756429269330518a6d44078ee86c7caaeacda7fd8eec64cc3104b4b933a3"
     end
   end
 
