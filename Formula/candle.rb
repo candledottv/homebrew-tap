@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.90"
+  version "0.13.91"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.90/candle-0.13.90-darwin-arm64.tar.gz"
-      sha256 "fc50bf8185ba4c59884315cbfa37d8c416a5251c43e275230e45ee8df4523793"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.91/candle-0.13.91-darwin-arm64.tar.gz"
+      sha256 "179a38ba352fc3091cf3c7eee74dd0033290d2af5b5b093488f7284d0e4e075f"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.90/candle-0.13.90-darwin-x64.tar.gz"
-      sha256 "864a12737ea2b0f07545742b3949dd2c2698bce58900b096abb6c49c8e93b03f"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.91/candle-0.13.91-darwin-x64.tar.gz"
+      sha256 "55ac528e35cc5f37aabc472d02e3f34eff5b67d556ef9b559db7babda3150f8b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.90/candle-0.13.90-linux-arm64.tar.gz"
-      sha256 "642c425e876ce658947c0626a6a700e91da32be99816141ff97484a28cac6834"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.91/candle-0.13.91-linux-arm64.tar.gz"
+      sha256 "4c8cd1a6b9e4b57c60c72412d2e7fb6f06f8e07c193f01fb638530771b822d91"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.90/candle-0.13.90-linux-x64.tar.gz"
-      sha256 "0aa4756429269330518a6d44078ee86c7caaeacda7fd8eec64cc3104b4b933a3"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.91/candle-0.13.91-linux-x64.tar.gz"
+      sha256 "d4f7c11984419f06f7702bc7106aec02d63cf8a3cc5e5b0254d53f2d8547a872"
     end
   end
 
