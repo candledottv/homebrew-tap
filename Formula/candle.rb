@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.93"
+  version "0.13.94"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.93/candle-0.13.93-darwin-arm64.tar.gz"
-      sha256 "1c3b1c057794a35bd11bcc9300802c50acf655d65a295489ff756a7804e7e68d"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.94/candle-0.13.94-darwin-arm64.tar.gz"
+      sha256 "be5cd34402e421c8d029b7624cf6c980ef3863ce33dc66eac2593a8f40f61198"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.93/candle-0.13.93-darwin-x64.tar.gz"
-      sha256 "8c7eb5e4319f09ee22f9fb331d3e894b44162039c61c026f946b0cfdcd0b5c53"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.94/candle-0.13.94-darwin-x64.tar.gz"
+      sha256 "eaa4e2fc2ef7edd29382d40b63f268457a17ab59eb038c6aae717d831cd0e30e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.93/candle-0.13.93-linux-arm64.tar.gz"
-      sha256 "09515a1015fd084dfa5e80b6ddc6128afc85d1f180c7b4eaaa889e79bb2de776"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.94/candle-0.13.94-linux-arm64.tar.gz"
+      sha256 "5a5f4c0763f637c121ef60a1558c2ef18497e4d9d46bd5bb5ec21c6750fb29dc"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.93/candle-0.13.93-linux-x64.tar.gz"
-      sha256 "084d1f09b1331254d60977e51378a0ee28684b7a3f4f02b1ac61b30048f9b34b"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.94/candle-0.13.94-linux-x64.tar.gz"
+      sha256 "6b155b25ed6146a3454e94221ead16c60c3352af27b3318e305a9003ef958415"
     end
   end
 
