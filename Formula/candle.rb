@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.92"
+  version "0.13.93"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.92/candle-0.13.92-darwin-arm64.tar.gz"
-      sha256 "906af4747fb07e67e571bb41ac4974af44e98043666d7e33cdde08826f96524e"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.93/candle-0.13.93-darwin-arm64.tar.gz"
+      sha256 "1c3b1c057794a35bd11bcc9300802c50acf655d65a295489ff756a7804e7e68d"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.92/candle-0.13.92-darwin-x64.tar.gz"
-      sha256 "3d43c7b358e4dadcbba7084c80a57980a29f6da34fa267b6d377fd15f000b8b5"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.93/candle-0.13.93-darwin-x64.tar.gz"
+      sha256 "8c7eb5e4319f09ee22f9fb331d3e894b44162039c61c026f946b0cfdcd0b5c53"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.92/candle-0.13.92-linux-arm64.tar.gz"
-      sha256 "96c7cdc659e65899d94cd6c265848c74c54b98473a08617b2adae5dec656aaa9"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.93/candle-0.13.93-linux-arm64.tar.gz"
+      sha256 "09515a1015fd084dfa5e80b6ddc6128afc85d1f180c7b4eaaa889e79bb2de776"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.92/candle-0.13.92-linux-x64.tar.gz"
-      sha256 "84b10641be32b79d38de7d86c443b78a1250329f76e8f5e5ec3afe734dc5b8ad"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.93/candle-0.13.93-linux-x64.tar.gz"
+      sha256 "084d1f09b1331254d60977e51378a0ee28684b7a3f4f02b1ac61b30048f9b34b"
     end
   end
 
