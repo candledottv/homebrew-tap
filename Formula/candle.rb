@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.94"
+  version "0.13.96"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.94/candle-0.13.94-darwin-arm64.tar.gz"
-      sha256 "be5cd34402e421c8d029b7624cf6c980ef3863ce33dc66eac2593a8f40f61198"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.96/candle-0.13.96-darwin-arm64.tar.gz"
+      sha256 "a552f448f48bd5cec95ccf94f25827b6e5df9ec66925d7f4bf101effb9789a0d"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.94/candle-0.13.94-darwin-x64.tar.gz"
-      sha256 "eaa4e2fc2ef7edd29382d40b63f268457a17ab59eb038c6aae717d831cd0e30e"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.96/candle-0.13.96-darwin-x64.tar.gz"
+      sha256 "18c4c70c34e553fc08de4a1d81ce19b259382893ef53ca77e076f71635ccd9de"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.94/candle-0.13.94-linux-arm64.tar.gz"
-      sha256 "5a5f4c0763f637c121ef60a1558c2ef18497e4d9d46bd5bb5ec21c6750fb29dc"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.96/candle-0.13.96-linux-arm64.tar.gz"
+      sha256 "cf8196d9b18d3be8e2692658e33e5f4c660fe7e168e55664897bb9cca92ebfda"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.94/candle-0.13.94-linux-x64.tar.gz"
-      sha256 "6b155b25ed6146a3454e94221ead16c60c3352af27b3318e305a9003ef958415"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.96/candle-0.13.96-linux-x64.tar.gz"
+      sha256 "7f18cc69d691a555ea9cf6be438eaf42589afb86d5e70539c9857880439a4ad6"
     end
   end
 
