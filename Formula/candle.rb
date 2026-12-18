@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.96"
+  version "0.13.97"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.96/candle-0.13.96-darwin-arm64.tar.gz"
-      sha256 "a552f448f48bd5cec95ccf94f25827b6e5df9ec66925d7f4bf101effb9789a0d"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.97/candle-0.13.97-darwin-arm64.tar.gz"
+      sha256 "80fe50e024def8f4380925a9235ff6babf129d1b5ef7922e6a3618fcf6e28bdb"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.96/candle-0.13.96-darwin-x64.tar.gz"
-      sha256 "18c4c70c34e553fc08de4a1d81ce19b259382893ef53ca77e076f71635ccd9de"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.97/candle-0.13.97-darwin-x64.tar.gz"
+      sha256 "991f8151221453ff0ca5f27d44bab27dbe806041e300e73c564fb625c21f9948"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.96/candle-0.13.96-linux-arm64.tar.gz"
-      sha256 "cf8196d9b18d3be8e2692658e33e5f4c660fe7e168e55664897bb9cca92ebfda"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.97/candle-0.13.97-linux-arm64.tar.gz"
+      sha256 "47ec34a64c8e627e5be3991c33fbfa115600a59136d78c7efaac7e56a5542dc2"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.96/candle-0.13.96-linux-x64.tar.gz"
-      sha256 "7f18cc69d691a555ea9cf6be438eaf42589afb86d5e70539c9857880439a4ad6"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.97/candle-0.13.97-linux-x64.tar.gz"
+      sha256 "a53d0ca276c32c30d856184ecea7ce726ca3b517b99930e4b685b7dfa8dd95f4"
     end
   end
 
