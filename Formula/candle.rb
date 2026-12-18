@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Candle CLI: wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.98"
+  version "0.13.99"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.98/candle-0.13.98-darwin-arm64.tar.gz"
-      sha256 "56934c8916b89f4fe27b1672582ea9bb427a2ecb564346180741314acec7862b"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.99/candle-0.13.99-darwin-arm64.tar.gz"
+      sha256 "c98b4f35cca16615b6cb7c15b05c7101da805461dbe83dfedde857a5c422d9a1"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.98/candle-0.13.98-darwin-x64.tar.gz"
-      sha256 "f846f30d79f6e666ad5dcebe9b3f76b4ac2a98dc368e161bd6819a33496e378b"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.99/candle-0.13.99-darwin-x64.tar.gz"
+      sha256 "d50fcad7dbb0ac80fa9e59b3788de8d50002ba73ebe6ae43341c8d0094dfe503"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.98/candle-0.13.98-linux-arm64.tar.gz"
-      sha256 "f1cbc5bec4dff8121de82ecc9f1e1f960c06d0676b915d0a621b0a15926a0db1"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.99/candle-0.13.99-linux-arm64.tar.gz"
+      sha256 "02cb2b3b9a6b862bf0228833e6a60051e47583cc28d9ff40fa985426141d786e"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.98/candle-0.13.98-linux-x64.tar.gz"
-      sha256 "1362eb036c94cfa97a5060f7f1c51e483801b3d7a1d37283160165af2111cddd"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.99/candle-0.13.99-linux-x64.tar.gz"
+      sha256 "70f65ad17a9663f4e89e78a9a44d29343a633b507c45d955f9433ccd6ac4a0b2"
     end
   end
 
