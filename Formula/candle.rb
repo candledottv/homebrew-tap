@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.99"
+  version "0.13.100"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.99/candle-0.13.99-darwin-arm64.tar.gz"
-      sha256 "c98b4f35cca16615b6cb7c15b05c7101da805461dbe83dfedde857a5c422d9a1"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.100/candle-0.13.100-darwin-arm64.tar.gz"
+      sha256 "880db79a9a8f2f475b099d57e33ab053df6e0933482217623211765df5fc686e"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.99/candle-0.13.99-darwin-x64.tar.gz"
-      sha256 "d50fcad7dbb0ac80fa9e59b3788de8d50002ba73ebe6ae43341c8d0094dfe503"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.100/candle-0.13.100-darwin-x64.tar.gz"
+      sha256 "c9d81f01bf1a7471eb240f572f94c9cb16ddfd436587bae607e6be34dd4cbe90"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.99/candle-0.13.99-linux-arm64.tar.gz"
-      sha256 "02cb2b3b9a6b862bf0228833e6a60051e47583cc28d9ff40fa985426141d786e"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.100/candle-0.13.100-linux-arm64.tar.gz"
+      sha256 "def82f97923c514217caad44c8ff18120deb9bab23c24e1239c50caabcdd339b"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.99/candle-0.13.99-linux-x64.tar.gz"
-      sha256 "70f65ad17a9663f4e89e78a9a44d29343a633b507c45d955f9433ccd6ac4a0b2"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.100/candle-0.13.100-linux-x64.tar.gz"
+      sha256 "b3a4fdf904ffee930c350fc0f9e698cf54b46e9abd7754ba2b86521d59aca3f2"
     end
   end
 
