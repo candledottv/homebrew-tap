@@ -11,6 +11,7 @@ jobs:
       - name: Tap this checkout and audit, install and test the formula
         run: |
           brew tap candledottv/tap "$(pwd)"
+          brew trust candledottv/tap
           brew audit --strict candledottv/tap/candle
           brew install --formula candledottv/tap/candle
           brew test candledottv/tap/candle
