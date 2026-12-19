@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.100"
+  version "0.13.101"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.100/candle-0.13.100-darwin-arm64.tar.gz"
-      sha256 "880db79a9a8f2f475b099d57e33ab053df6e0933482217623211765df5fc686e"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.101/candle-0.13.101-darwin-arm64.tar.gz"
+      sha256 "74b97c8b75bdb85747845e7afd3a1c1b99054e2211ccee916b32294dd94b9667"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.100/candle-0.13.100-darwin-x64.tar.gz"
-      sha256 "c9d81f01bf1a7471eb240f572f94c9cb16ddfd436587bae607e6be34dd4cbe90"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.101/candle-0.13.101-darwin-x64.tar.gz"
+      sha256 "a93b820a678bab89f8916a06e51df580a64e905af9b745df0da76019de151212"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.100/candle-0.13.100-linux-arm64.tar.gz"
-      sha256 "def82f97923c514217caad44c8ff18120deb9bab23c24e1239c50caabcdd339b"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.101/candle-0.13.101-linux-arm64.tar.gz"
+      sha256 "0879c2e2a453790b3ad0f0ffcf797f1a6440b6e83b60d7f74f4f5a00b06a90e9"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.100/candle-0.13.100-linux-x64.tar.gz"
-      sha256 "b3a4fdf904ffee930c350fc0f9e698cf54b46e9abd7754ba2b86521d59aca3f2"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.101/candle-0.13.101-linux-x64.tar.gz"
+      sha256 "264cbe0a475b5a78f3aa4279e0e2a8af9c00d0ccd7abc5cbccdae63d23ef5803"
     end
   end
 
