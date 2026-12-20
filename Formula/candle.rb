@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.101"
+  version "0.13.102"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.101/candle-0.13.101-darwin-arm64.tar.gz"
-      sha256 "74b97c8b75bdb85747845e7afd3a1c1b99054e2211ccee916b32294dd94b9667"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.102/candle-0.13.102-darwin-arm64.tar.gz"
+      sha256 "0a94137c36b3b0422e54781301cc61de2b1941500352f4a925e49401f2fe3acf"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.101/candle-0.13.101-darwin-x64.tar.gz"
-      sha256 "a93b820a678bab89f8916a06e51df580a64e905af9b745df0da76019de151212"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.102/candle-0.13.102-darwin-x64.tar.gz"
+      sha256 "f5ce0525a78319d66ae32298a8b90cd3fac66134a9919b5704ebc1548ec865a2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.101/candle-0.13.101-linux-arm64.tar.gz"
-      sha256 "0879c2e2a453790b3ad0f0ffcf797f1a6440b6e83b60d7f74f4f5a00b06a90e9"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.102/candle-0.13.102-linux-arm64.tar.gz"
+      sha256 "30539cf724df1aff5380a6ca566642657d0d54f65f4a410ca7fa6592c46064f3"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.101/candle-0.13.101-linux-x64.tar.gz"
-      sha256 "264cbe0a475b5a78f3aa4279e0e2a8af9c00d0ccd7abc5cbccdae63d23ef5803"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.102/candle-0.13.102-linux-x64.tar.gz"
+      sha256 "52e14f3899e425ad4e8158dca82088eb36a9b6378e700182a7d2e687a5f24c0c"
     end
   end
 
