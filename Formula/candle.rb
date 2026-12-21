@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.103"
+  version "0.13.104"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.103/candle-0.13.103-darwin-arm64.tar.gz"
-      sha256 "d9498595314e5fe3a16434ec95152bcbdd57c9ba60201ee5ad9ee272bb44d97f"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.104/candle-0.13.104-darwin-arm64.tar.gz"
+      sha256 "511e8653379248bcb8f7ab4742a6a4c6098be77a7cda8c91310f19c338cd0036"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.103/candle-0.13.103-darwin-x64.tar.gz"
-      sha256 "500c71b3eb4ffbd9eef67eaebdb194fa6c808f2cd958e0276bad7ed8a3744246"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.104/candle-0.13.104-darwin-x64.tar.gz"
+      sha256 "25871f79f956eac88c6c24955b87e2ccd1252f53d42b2ab470cd7761209c9391"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.103/candle-0.13.103-linux-arm64.tar.gz"
-      sha256 "e4ce422bdc60a1fd19b4f1e79c2e1f6aa4ead32df9b8b2dcdfca9b4051d272e2"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.104/candle-0.13.104-linux-arm64.tar.gz"
+      sha256 "c6b6bfce321f80af99e17402c9f5c368b4f151a0d8f994a3cc18803af2f4a399"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.103/candle-0.13.103-linux-x64.tar.gz"
-      sha256 "b779e73b3d829638d26c98bce82e5580f458c1ff7f35f96dba566482b51fe5e0"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.104/candle-0.13.104-linux-x64.tar.gz"
+      sha256 "9dff8e1740cb6b9daaea1ef76aff9bcc3ddeb7f47762ee2b9b468e51a70c2b06"
     end
   end
 
