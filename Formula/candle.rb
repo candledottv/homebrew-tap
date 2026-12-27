@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.109"
+  version "0.13.110"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.109/candle-0.13.109-darwin-arm64.tar.gz"
-      sha256 "784dc02b80b6c8d0de15a6e325b3a4ea70809bfe365c555792dfa0f1be15def1"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.110/candle-0.13.110-darwin-arm64.tar.gz"
+      sha256 "546c8b98d194c0d73edde1795f24e924df45a2b9af70b1d62abd5c72150c6ea5"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.109/candle-0.13.109-darwin-x64.tar.gz"
-      sha256 "7ff2c03d8c891c36bbb3f3d7701b8b88338f080ef1fd4af504bac5214489c5fa"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.110/candle-0.13.110-darwin-x64.tar.gz"
+      sha256 "a65f35508622dbb3bd193e790f3c6bba7bafa6b2af9bf86ef7fbcd426670c698"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.109/candle-0.13.109-linux-arm64.tar.gz"
-      sha256 "b5d8f1479c8c55a6c74c33ba8a68780ec3750dfb7ad3f351992add8cffa2e0fe"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.110/candle-0.13.110-linux-arm64.tar.gz"
+      sha256 "99d61492808cda2b99b60183d6bb5648173214f4b997b0f4312c0dac19d520c2"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.109/candle-0.13.109-linux-x64.tar.gz"
-      sha256 "97088f3078b08740ffb51239632edbf3d6388341083d1d71be5fa8c363d342bd"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.110/candle-0.13.110-linux-x64.tar.gz"
+      sha256 "fe0485c6880a8aa8c376c74bd6a9b35fc369ebc688a7997ce76e747e88342040"
     end
   end
 
