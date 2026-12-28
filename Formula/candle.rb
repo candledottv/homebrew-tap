@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.111"
+  version "0.13.112"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.111/candle-0.13.111-darwin-arm64.tar.gz"
-      sha256 "d39d5abda165a167a9cb1bcb29b47d8747c58752cb899af34dfb116d9244fd9b"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.112/candle-0.13.112-darwin-arm64.tar.gz"
+      sha256 "fd5ce678e94a2f865d213c51b053a4d7931fc20b49a2cc0c344d67b073873035"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.111/candle-0.13.111-darwin-x64.tar.gz"
-      sha256 "a5dbc7f8e34ae833eca1a25387c5e25d3d69519ef7c19c9b4f8074a3f5e79bb1"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.112/candle-0.13.112-darwin-x64.tar.gz"
+      sha256 "a552e3067928e3fd8b4d9226efa452d493bda5ca6986c95eaa66c3040ddd0a2e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.111/candle-0.13.111-linux-arm64.tar.gz"
-      sha256 "3abe432c9b17183263ff8f75ec64ce3cd9f456c58ef3dc443d712f4db8a21f5e"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.112/candle-0.13.112-linux-arm64.tar.gz"
+      sha256 "18c2fc0db402a5c6aa801549554338593dd850c5d1c21929dc8e2247f707b61e"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.111/candle-0.13.111-linux-x64.tar.gz"
-      sha256 "9371925714997e7d4e1eb6c5e73113c28b751c807b37f49ecadfd792168821d9"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.112/candle-0.13.112-linux-x64.tar.gz"
+      sha256 "a82848eb472ffdc0ce9fbfe88aa63b4a6eb2967c5f00e190a9a16596bb2a4e96"
     end
   end
 
