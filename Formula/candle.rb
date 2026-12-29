@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.112"
+  version "0.13.113"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.112/candle-0.13.112-darwin-arm64.tar.gz"
-      sha256 "fd5ce678e94a2f865d213c51b053a4d7931fc20b49a2cc0c344d67b073873035"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.113/candle-0.13.113-darwin-arm64.tar.gz"
+      sha256 "08137ef882b7a4965c2458342cc91c9d7df43ccc0d01a726bef434b1a21f99c6"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.112/candle-0.13.112-darwin-x64.tar.gz"
-      sha256 "a552e3067928e3fd8b4d9226efa452d493bda5ca6986c95eaa66c3040ddd0a2e"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.113/candle-0.13.113-darwin-x64.tar.gz"
+      sha256 "a74c8ab8409b3b1fb2c2c109178fcf838e668cd289f7d3944799c7c7c9a943a3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.112/candle-0.13.112-linux-arm64.tar.gz"
-      sha256 "18c2fc0db402a5c6aa801549554338593dd850c5d1c21929dc8e2247f707b61e"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.113/candle-0.13.113-linux-arm64.tar.gz"
+      sha256 "d2a611bd66ccc086c0b065e23c995dc8d93c2edfc5fa5169534e60f7188e869d"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.112/candle-0.13.112-linux-x64.tar.gz"
-      sha256 "a82848eb472ffdc0ce9fbfe88aa63b4a6eb2967c5f00e190a9a16596bb2a4e96"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.113/candle-0.13.113-linux-x64.tar.gz"
+      sha256 "b2e1e76c59f18cbf039d04870425c1ffb6d690eb50014c0d6b8b55bceaa921c7"
     end
   end
 
