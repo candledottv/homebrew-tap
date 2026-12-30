@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.13.113"
+  version "0.14.0"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.113/candle-0.13.113-darwin-arm64.tar.gz"
-      sha256 "08137ef882b7a4965c2458342cc91c9d7df43ccc0d01a726bef434b1a21f99c6"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.14.0/candle-0.14.0-darwin-arm64.tar.gz"
+      sha256 "73fad8cc9adb6a72504fcd42212a5551068d8913fcd94c8521dee642eae7c806"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.113/candle-0.13.113-darwin-x64.tar.gz"
-      sha256 "a74c8ab8409b3b1fb2c2c109178fcf838e668cd289f7d3944799c7c7c9a943a3"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.14.0/candle-0.14.0-darwin-x64.tar.gz"
+      sha256 "3d5678874e2f65f9851fcb501292f953e603207d6036e96ad290b6f1ad04f46f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.113/candle-0.13.113-linux-arm64.tar.gz"
-      sha256 "d2a611bd66ccc086c0b065e23c995dc8d93c2edfc5fa5169534e60f7188e869d"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.14.0/candle-0.14.0-linux-arm64.tar.gz"
+      sha256 "35cfe383e3f4a202508a3db0d0cc74a70c8992152f6dd120413a10df83e2f43d"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.13.113/candle-0.13.113-linux-x64.tar.gz"
-      sha256 "b2e1e76c59f18cbf039d04870425c1ffb6d690eb50014c0d6b8b55bceaa921c7"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.14.0/candle-0.14.0-linux-x64.tar.gz"
+      sha256 "3b64a15fa98d5a506d7c651a36d766f15a5d6076c5c97e9fc2c20f6948594868"
     end
   end
 
