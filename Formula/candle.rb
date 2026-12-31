@@ -1,7 +1,7 @@
 class Candle < Formula
   desc "Wallets, API keys and the MCP server from your terminal"
   homepage "https://candle.tv"
-  version "0.14.0"
+  version "0.15.0"
   license "MIT"
 
   # The security key helper (candle-fido2) loads libfido2 at run time; Homebrew's is the one it finds.
@@ -14,23 +14,23 @@ class Candle < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.14.0/candle-0.14.0-darwin-arm64.tar.gz"
-      sha256 "73fad8cc9adb6a72504fcd42212a5551068d8913fcd94c8521dee642eae7c806"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.15.0/candle-0.15.0-darwin-arm64.tar.gz"
+      sha256 "19378b64215609df66f8fbd88e594503228c3a2da62c5e15d68c7049ef4d8609"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.14.0/candle-0.14.0-darwin-x64.tar.gz"
-      sha256 "3d5678874e2f65f9851fcb501292f953e603207d6036e96ad290b6f1ad04f46f"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.15.0/candle-0.15.0-darwin-x64.tar.gz"
+      sha256 "a99376a3f6740fa3b31ae22de64db406773c7ef805ef6bea0380ecdbd4925239"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.14.0/candle-0.14.0-linux-arm64.tar.gz"
-      sha256 "35cfe383e3f4a202508a3db0d0cc74a70c8992152f6dd120413a10df83e2f43d"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.15.0/candle-0.15.0-linux-arm64.tar.gz"
+      sha256 "eb103544b8cb5ebd743704184b3ea29566ce824acdd4a60fc1255e1ac3844941"
     end
     on_intel do
-      url "https://github.com/candledottv/cli/releases/download/cli-v0.14.0/candle-0.14.0-linux-x64.tar.gz"
-      sha256 "3b64a15fa98d5a506d7c651a36d766f15a5d6076c5c97e9fc2c20f6948594868"
+      url "https://github.com/candledottv/cli/releases/download/cli-v0.15.0/candle-0.15.0-linux-x64.tar.gz"
+      sha256 "b41b7d1810df19d5602d9287b3888cb0437bb6f6a6c58278a342c1eeebfba2f5"
     end
   end
 
